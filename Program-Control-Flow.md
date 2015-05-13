@@ -1,0 +1,1 @@
+This article will describe the main control flow of the program within jsFO. It will describe the core functionality of input handling, rendering, and how the control flow is handled across multiple GameState instances.
